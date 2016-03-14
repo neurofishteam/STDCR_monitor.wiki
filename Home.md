@@ -33,7 +33,7 @@ Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplik
 
 •	snadné a přehledné ovládání stimulátoru, 
 
-•	komunikace stimulátoru s počítačem Raspberry pi 2. +diagram datový toků, případů užití, diagram tříd
+•	komunikace stimulátoru s počítačem Raspberry pi 2. 
 
 ## 2.3	Třídy uživatelů
 
