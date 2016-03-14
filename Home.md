@@ -60,3 +60,55 @@ Uživatelská dokumentace bude obsahovat návod k ovládání programu.
 ## 2.7	Předpoklady a závislosti
 
 Aplikace by měla být nezávislá na operačním systému, vyžadována je pouze přítomnost Qt 4 frameworku, ale primárně je vyvíjena pro linuxový operační systém. 
+
+# 3.	Funkce systému
+
+## 3.1	Nastavení parametrů stimulátoru
+
+### 3.1.1	Popis a priorita
+
+	Nastaví parametry stimulátoru přes rozhraní Bluetooth nebo sériový port. Parametry budou zadávány do GUI aplikace. Priorita vysoká. 
+
+###  3.1.2	Události a odpovědi
+
+	Tato funkce bude reagovat na požadavek z aplikace pro přenos parametrů. 
+
+###  3.1.3	Funkční požadavky
+
+•	POŽADAVEK-1: komunikace pomocí Bluetooth 
+	
+•	POŽADAVEK-2: komunikace pomocí sériového portu 
+
+•	POŽADAVEK-3: GUI aplikace
+
+## 3.2	Uložení naměřených dat
+
+### 3.2.1	Popis a priorita
+
+	Funkce bude ukládat naměřená data do souboru. Priorita střední.
+
+### 3.2.2	Události a odpovědi
+
+	Aplikace uživateli umožní uložení přijatých dat do libovolného textového souboru. 
+
+### 3.2.3	Funkční požadavky
+
+•	POŽADAVEK-1: uložení získaných dat
+	
+•	POŽADAVEK-2: formát uložených dat umožní jejich další zpracování 
+
+## 3.3	Uložení a načtení schémat nastavení stimulátoru 
+
+### 3.3.1	Popis a priorita
+
+	Funkce umožní uložit, případně načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
+
+### 3.3.2	Události a odpovědi
+
+	Aplikace uživateli umožní uložení, případně načtení nastavení stimulátoru pro jednotlivé testy.
+	
+### 3.3.3	Funkční požadavky
+
+•	POŽADAVEK-1: uložení nastavení 	
+
+•	POŽADAVEK-2: načtení nastavení   
