@@ -21,3 +21,8 @@ Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimul
 •	Qt4 knihovna - qt.io
 
 
+# 2.	Obecný popis
+
+## 2.1	Kontext systému
+
+Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplikace bude umožňovat snadné a přehledné zadávání parametrů pro stimulátor.
