@@ -28,3 +28,17 @@ Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimul
 Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplikace bude umožňovat snadné a přehledné zadávání parametrů pro stimulátor.
 
 ![vztahy systému](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/obrazek_2.1.png)
+
+## 2.2	Funkce produktu
+
+•	snadné a přehledné ovládání stimulátoru, 
+
+•	komunikace stimulátoru s počítačem Raspberry pi 2. +diagram datový toků, případů užití, diagram tříd
+
+## 2.3	Třídy uživatelů
+
+•	LAIK - osoba, jež nemusí zcela rozumět problematice, ale z aplikace pochopí a zaznamená výsledky.
+
+•	ODBORNÍK - osoba, která rozumí problematice a využije zaznamenaných dat, případně data pomocí aplikace pouze zaznamená.
+
+•	PACIENT - osoba, která je vystavena testům stimulátoru. Může sledovat výsledky testů.
