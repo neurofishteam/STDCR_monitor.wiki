@@ -26,3 +26,5 @@ Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimul
 ## 2.1	Kontext systému
 
 Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplikace bude umožňovat snadné a přehledné zadávání parametrů pro stimulátor.
+
+![vztahy systému](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/obrazek_2.1.png)
