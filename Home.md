@@ -67,11 +67,11 @@ Aplikace by měla být nezávislá na operačním systému, vyžadována je pouz
 
 ### 3.1.1	Popis a priorita
 
-	Nastaví parametry stimulátoru přes rozhraní Bluetooth nebo sériový port. Parametry budou zadávány do GUI aplikace. Priorita vysoká. 
+Nastaví parametry stimulátoru přes rozhraní Bluetooth nebo sériový port. Parametry budou zadávány do GUI aplikace. Priorita vysoká. 
 
 ###  3.1.2	Události a odpovědi
 
-	Tato funkce bude reagovat na požadavek z aplikace pro přenos parametrů. 
+Tato funkce bude reagovat na požadavek z aplikace pro přenos parametrů. 
 
 ###  3.1.3	Funkční požadavky
 
@@ -85,11 +85,11 @@ Aplikace by měla být nezávislá na operačním systému, vyžadována je pouz
 
 ### 3.2.1	Popis a priorita
 
-	Funkce bude ukládat naměřená data do souboru. Priorita střední.
+Funkce bude ukládat naměřená data do souboru. Priorita střední.
 
 ### 3.2.2	Události a odpovědi
 
-	Aplikace uživateli umožní uložení přijatých dat do libovolného textového souboru. 
+Aplikace uživateli umožní uložení přijatých dat do libovolného textového souboru. 
 
 ### 3.2.3	Funkční požadavky
 
@@ -101,11 +101,11 @@ Aplikace by měla být nezávislá na operačním systému, vyžadována je pouz
 
 ### 3.3.1	Popis a priorita
 
-	Funkce umožní uložit, případně načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
+Funkce umožní uložit, případně načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
 
 ### 3.3.2	Události a odpovědi
 
-	Aplikace uživateli umožní uložení, případně načtení nastavení stimulátoru pro jednotlivé testy.
+Aplikace uživateli umožní uložení, případně načtení nastavení stimulátoru pro jednotlivé testy.
 	
 ### 3.3.3	Funkční požadavky
 
