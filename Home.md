@@ -116,3 +116,27 @@ Aplikace uživateli umožní uložení a načtení nastavení stimulátoru pro j
 •	POŽADAVEK-1: uložení nastavení 	
 
 •	POŽADAVEK-2: načtení nastavení   
+
+# 4.	Požadavky na vnější rozhraní 
+
+## 4.1	Uživatelská rozhraní
+
+        //TODO
+
+## 4.2	Hardwarová rozhraní 
+
+        //TODO
+
+## 4.3	Softwarová rozhraní
+
+•	C++
+
+•	Knihovna Qt
+
+## 4.4	Komunikační rozhraní
+
+•	protokol pro přenos - [protokol](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf)
+
+•	Bluetooth/sériový port
+
+
