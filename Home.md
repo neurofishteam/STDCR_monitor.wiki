@@ -4,21 +4,23 @@
 
 Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umožňovat do grafického rozhraní zadávat parametry a ovládat stimulátor pro neuroinformatické experimenty vytvořený na KIV. Komunikace se stimulátorem bude vedena přes Bluetooth, případně přes sériový port. Aplikace bude umožňovat zadávání parametrů stimulace, ovládání stimulátoru (spuštění a zastavení stimulace) a zobrazení výsledků některých experimentů (reakční doba měřené osoby).
 
+Stimulátor je používán pro psychologický výzkum a klinickou diagnostiku. Je vybaven generátorem signálů pro synchronizaci s počítačem, na kterém jsou zaznamenávány vyšetřované mozkové aktivity.
+
 ## 1.2	Cílové publikum, návod ke čtení
 
-Specifikace slouží k popisu celého projektu. Primárně slouží jako dohoda mezi zadavatelem Ing. Pavlem Mautnerem, Ph.D. a týmem. Další osobou, které je tento dokument určen, je přednášející a cvičící předmětu KIV/ZSWI Ing. Roman Mouček, Ph.D.
+Specifikace slouží k popisu celého produktu. Primárně slouží jako dohoda mezi zadavatelem Ing. Pavlem Mautnerem, Ph.D. a týmem. Další osobou, které je tento dokument určen, je přednášející a cvičící předmětu KIV/ZSWI Ing. Roman Mouček, Ph.D.
 
 ## 1.3	Rozsah projektu
 
-Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimulátoru. Vytvořit přenos parametrů mezi aplikací a stimulátorem přes sériové rozhraní a Bluetooth.
+Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimulátoru. Definovat a implementovat přenos parametrů mezi aplikací a stimulátorem přes sériové rozhraní a Bluetooth.
 
 ## 1.4	Odkazy
 
-•	hardware stimulator - neuroinformatics.kiv.zcu.cz
+•	hardware stimulator - [neuroinformatics.kiv.zcu.cz](http://neuroinformatics.kiv.zcu.cz/articles/read/hardware-stimulator-for-cognitive-research_2015-01-15)
 
-•	Raspberry Pi 2 - raspberrypi.org
+•	Raspberry Pi 2 - [raspberrypi.org](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 
-•	Qt 4 knihovna - qt.io
+•	Qt 4 knihovna - [qt.io](http://www.qt.io/)
 
 
 # 2.	Obecný popis
