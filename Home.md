@@ -22,6 +22,7 @@ Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimul
 
 •	Qt 4 knihovna - [qt.io](http://www.qt.io/)
 
+•	protokol pro přenos - [protokol](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf)
 
 # 2.	Obecný popis
 
@@ -29,7 +30,8 @@ Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimul
 
 Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplikace bude umožňovat snadné a přehledné zadávání parametrů pro stimulátor.
 
-![vztahy systému](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/obrazek_2.1.png)
+
+![vztahy systému](https://github.com/neurofishteam/STDCR_monitor/blob/master/obrazek_2.1.png)
 
 ## 2.2	Funkce produktu
 
@@ -39,17 +41,13 @@ Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplik
 
 ## 2.3	Třídy uživatelů
 
-•	LAIK - osoba, jež nemusí zcela rozumět problematice, ale z aplikace pochopí a zaznamená výsledky.
-
 •	ODBORNÍK - osoba, která rozumí problematice a využije zaznamenaných dat, případně data pomocí aplikace pouze zaznamená.
-
-•	PACIENT - osoba, která je vystavena testům stimulátoru. Může sledovat výsledky testů.
 
 ## 2.4	Provozní prostředí
 
 Aplikace bude provozována na počítači Raspberry Pi 2 s linuxovým systémem. Parametry hardwaru jsou následující: procesor ARM Broadcom BCM2836 (0.9 GHz) a 1 GB RAM.
 Na počítači je vyžadována přítomnost Bluetooth modulu a podpora frameworku Qt 4. 
-Aplikace je primárně vyvíjena pro potřeby výzkumu na NTIS v Plzni a následně pro lékařské pracovníky. 
+Aplikace je primárně vyvíjena pro potřeby výzkumu na NTIS v Plzni. 
 
 ## 2.5	Omezení návrhu a implementace
 
@@ -57,13 +55,19 @@ Aplikace musí být psána v jazyce C++ s knihovnou Qt 4. Přenos parametrů je 
 
 ## 2.6	Uživatelská dokumentace 
 
-Uživatelská dokumentace bude obsahovat návod k ovládání programu. 
+Uživatelská dokumentace bude obsahovat návod k ovládání programu pro běžné užívání. Dokumentace bude dodána v pdf souboru při odevzdání produktu.
 
 ## 2.7	Předpoklady a závislosti
 
-Aplikace by měla být nezávislá na operačním systému, vyžadována je pouze přítomnost Qt 4 frameworku, ale primárně je vyvíjena pro linuxový operační systém. 
+Aplikace je primárně vyvíjena pro linuxový operační systém, podpora jiných operačních systémů není zajištěna. Vyžadována je přítomnost Qt 4 frameworku. 
 
 # 3.	Funkce systému
+
+Funkce jsou řazeny podle priorit zadavatele a nutnosti splnění požadavku.
+
+Priorita vysoká - nejvyšší priorita, požadavek musí být splněn
+
+Priorita střední - práce na těchto funkcích začíná až po splnění požadavků s vysokou prioritou
 
 ## 3.1	Nastavení parametrů stimulátoru
 
@@ -73,7 +77,7 @@ Nastaví parametry stimulátoru přes rozhraní Bluetooth nebo sériový port. P
 
 ###  3.1.2	Události a odpovědi
 
-Tato funkce bude reagovat na požadavek z aplikace pro přenos parametrů. 
+Nastavení a uložení parametrů a následné odeslání do stimulátoru. 
 
 ###  3.1.3	Funkční požadavky
 
@@ -81,7 +85,7 @@ Tato funkce bude reagovat na požadavek z aplikace pro přenos parametrů.
 	
 •	POŽADAVEK-2: komunikace pomocí sériového portu 
 
-•	POŽADAVEK-3: GUI aplikace
+•	POŽADAVEK-3: vytvoření GUI aplikace
 
 ## 3.2	Uložení naměřených dat
 
@@ -95,19 +99,17 @@ Aplikace uživateli umožní uložení přijatých dat do libovolného textovéh
 
 ### 3.2.3	Funkční požadavky
 
-•	POŽADAVEK-1: uložení získaných dat
-	
-•	POŽADAVEK-2: formát uložených dat umožní jejich další zpracování 
-
+•	POŽADAVEK-1: uložení získaných dat do xml souboru pro další zpracování
+	 
 ## 3.3	Uložení a načtení schémat nastavení stimulátoru 
 
 ### 3.3.1	Popis a priorita
 
-Funkce umožní uložit, případně načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
+Funkce umožní uložit a načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
 
 ### 3.3.2	Události a odpovědi
 
-Aplikace uživateli umožní uložení, případně načtení nastavení stimulátoru pro jednotlivé testy.
+Aplikace uživateli umožní uložení a načtení nastavení stimulátoru pro jednotlivé testy.
 	
 ### 3.3.3	Funkční požadavky
 
