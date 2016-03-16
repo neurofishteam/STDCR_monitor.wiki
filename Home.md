@@ -13,6 +13,8 @@
 [6. Ostatní požadavky](https://github.com/neurofishteam/STDCR_monitor/wiki#6----ostatn%C3%AD-po%C5%BEadavky)
 
 
+### Verze dokumentu 1.0
+
 
 # 1.	Úvod
 
