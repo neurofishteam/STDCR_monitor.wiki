@@ -150,4 +150,19 @@ Stimulátor pro měření experimentů - [popis stimulátoru](https://github.com
 
 •	sériový port
 
+# 5.	Další parametrické (mimofunkční) požadavky
+
+## 5.1	Výkonnostní požadavky
+
+Omezení je dáno výkonem Raspberry Pi 2, který byl popsán v odstavci [2.4](https://github.com/neurofishteam/STDCR_monitor/wiki#24--provozn%C3%AD-prost%C5%99ed%C3%AD)
+
+## 5.2	Bezpečnostní požadavky
+
+Bezpečnostní požadavky nejsou kladeny. 
+
+## 5.3	Kvalitativní parametry
+
+•	intuitivní a přehledné ovládání,
+
+•	zabránění zadání špatných parametrů.
 
