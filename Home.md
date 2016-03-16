@@ -121,12 +121,21 @@ Aplikace uživateli umožní uložení a načtení nastavení stimulátoru pro j
 
 ## 4.1	Uživatelská rozhraní
 
-        //TODO
+Uživatelské rozhraní bude obsahovat sadu displejů:
+
+•	hlavní menu pro výběr požadovaného testu, 
+
+•	displej pro nastavení ERP testu - obsahuje možnost přidat více LED, 
+
+•	displej pro nastavení BCI testů (f-VEP, t-VEP, c-VEP),
+
+•	displej pro nastavení testu reakční doby a průběhu testu,
+
+•	displej pro testování stavu stimulátoru.
 
 ## 4.2	Hardwarová rozhraní 
 
-        //TODO
-
+Stimulátor pro měření experimentů - [popis stimulátoru](https://github.com/neurofishteam/STDCR_monitor/blob/master/Stimulation%20device%20for%20cognitive%20research.pdf)
 ## 4.3	Softwarová rozhraní
 
 •	C++
@@ -137,6 +146,8 @@ Aplikace uživateli umožní uložení a načtení nastavení stimulátoru pro j
 
 •	protokol pro přenos - [protokol](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf)
 
-•	Bluetooth/sériový port
+•	Bluetooth
+
+•	sériový port
 
 
