@@ -166,3 +166,12 @@ Bezpečnostní požadavky nejsou kladeny.
 
 •	zabránění zadání špatných parametrů.
 
+# 6.	Ostatní požadavky
+
+##	Dodatek A: Slovníček
+
+•	Elektroencefalografie (EEG) - diagnostická metoda pro vyšetřování mozkové aktivity. Snímajícími elektrodami může být sledován elektrický potenciál mozku. 
+
+•	Evokované potenciály (ERP) - elektrofyziologické odpovědi centrálního nervového systému na různé druhy stimulů. 
+
+•	Brain-computer interface (BCI) - umožňuje lidem komunikovat a ovládat vnější svět bez cesty prostřednictvím mozku a periferních nervů a svalů
