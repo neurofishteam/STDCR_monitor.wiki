@@ -1,3 +1,19 @@
+# 	Obsah
+
+[1. Úvod](https://github.com/neurofishteam/STDCR_monitor/wiki#1----%C3%9Avod)
+
+[2. Obecný popis](https://github.com/neurofishteam/STDCR_monitor/wiki#2----obecn%C3%BD-popis)
+
+[3. Funkce systému](https://github.com/neurofishteam/STDCR_monitor/wiki#3----funkce-syst%C3%A9mu)
+
+[4. Požadavky na vnější rozhraní](https://github.com/neurofishteam/STDCR_monitor/wiki#4----po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
+
+[5. Další parametrické (mimofunkční) požadavky](https://github.com/neurofishteam/STDCR_monitor/wiki#5----dal%C5%A1%C3%AD-parametrick%C3%A9-mimofunk%C4%8Dn%C3%AD-po%C5%BEadavky)
+
+[6. Ostatní požadavky](https://github.com/neurofishteam/STDCR_monitor/wiki#6----ostatn%C3%AD-po%C5%BEadavky)
+
+
+
 # 1.	Úvod
 
 ## 1.1	Předmět specifikace
