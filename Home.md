@@ -64,7 +64,7 @@ Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplik
 ## 2.4	Provozní prostředí
 
 Aplikace bude provozována na počítači Raspberry Pi 2 s linuxovým systémem. Parametry hardwaru jsou následující: procesor ARM Broadcom BCM2836 (0.9 GHz) a 1 GB RAM.
-Na počítači je vyžadována přítomnost Bluetooth modulu a podpora frameworku Qt 4. 
+Na počítači je vyžadována přítomnost Bluetooth modulu nebo funkční sériový port a podpora frameworku Qt 4. 
 Aplikace je primárně vyvíjena pro potřeby výzkumu na NTIS v Plzni. 
 
 ## 2.5	Omezení návrhu a implementace
@@ -139,17 +139,17 @@ Aplikace uživateli umožní uložení a načtení nastavení stimulátoru pro j
 
 ## 4.1	Uživatelská rozhraní
 
-Uživatelské rozhraní bude obsahovat sadu displejů:
+Uživatelské rozhraní bude obsahovat sadu menu:
 
 •	hlavní menu pro výběr požadovaného testu, 
 
-•	displej pro nastavení ERP testu - obsahuje možnost přidat více LED, 
+•	menu pro nastavení ERP testu - obsahuje možnost přidat více LED, 
 
-•	displej pro nastavení BCI testů (f-VEP, t-VEP, c-VEP),
+•	menu pro nastavení BCI testů (f-VEP, t-VEP, c-VEP),
 
-•	displej pro nastavení testu reakční doby a průběhu testu,
+•	menu pro nastavení testu reakční doby a průběhu testu,
 
-•	displej pro testování stavu stimulátoru.
+•	menu pro testování stavu stimulátoru.
 
 ## 4.2	Hardwarová rozhraní 
 
