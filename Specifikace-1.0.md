@@ -46,7 +46,7 @@ Naším úkolem je vytvořit grafické rozhraní v linuxu pro ovládání stimul
 
 ## 2.1	Kontext systému
 
-Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplikace bude umožňovat snadné a přehledné zadávání parametrů pro stimulátor.
+Cílem aplikace je nahradit dotykový displej umístěný na stimulátoru. Aplikace bude umožňovat snadné a přehledné zadávání parametrů pro stimulátor. Aplikace bude provozována na počítači Raspberry Pi 2 s linuxovým systémem.
 
 
 ![vztahy systému](https://github.com/neurofishteam/STDCR_monitor/blob/master/obrazek_2.1.png)
@@ -113,21 +113,21 @@ Funkce bude ukládat naměřená data do souboru. Priorita střední.
 
 ### 3.2.2	Události a odpovědi
 
-Aplikace uživateli umožní uložení přijatých dat do libovolného textového souboru. 
+Aplikace uživateli umožní uložení přijatých dat do textového souboru s libovolným názvem. 
 
 ### 3.2.3	Funkční požadavky
 
 •	POŽADAVEK-1: uložení získaných dat do xml souboru pro další zpracování
 	 
-## 3.3	Uložení a načtení schémat nastavení stimulátoru 
+## 3.3	Uložení, načtení schémat nastavení stimulátoru 
 
 ### 3.3.1	Popis a priorita
 
-Funkce umožní uložit a načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
+Funkce umožní uložit, načíst nastavení stimulátoru pro jednotlivé testy. Priorita střední.
 
 ### 3.3.2	Události a odpovědi
 
-Aplikace uživateli umožní uložení a načtení nastavení stimulátoru pro jednotlivé testy.
+Aplikace uživateli umožní uložení, načtení nastavení stimulátoru pro jednotlivé testy.
 	
 ### 3.3.3	Funkční požadavky
 
@@ -180,9 +180,9 @@ Bezpečnostní požadavky nejsou kladeny.
 
 ## 5.3	Kvalitativní parametry
 
-•	intuitivní a přehledné ovládání,
+•	intuitivní a přehledné ovládání viz. [návrh](https://drive.google.com/folderview?id=0BxYKGaYqCpP_djgzbHBaUE90RTg&usp=sharing),
 
-•	zabránění zadání špatných parametrů.
+•	zabránění zadání špatných parametrů určením rozsahu hodnot.
 
 # 6.	Ostatní požadavky
 
