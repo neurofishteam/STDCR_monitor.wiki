@@ -192,4 +192,4 @@ Bezpečnostní požadavky nejsou kladeny.
 
 •	Evokované potenciály (ERP) - elektrofyziologické odpovědi centrálního nervového systému na různé druhy stimulů. 
 
-•	Brain-computer interface (BCI) - umožňuje lidem komunikovat a ovládat vnější svět bez cesty prostřednictvím mozku a periferních nervů a svalů
+•	Brain-computer interface (BCI) - umožňuje lidem komunikovat a ovládat vnější svět bez cesty prostřednictvím mozku a periferních nervů a svalů.
