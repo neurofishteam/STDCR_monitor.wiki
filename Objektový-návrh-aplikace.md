@@ -1,6 +1,6 @@
 # Obsah
 
-[1. Úvod](https://github.com/neurofishteam/STDCR_monitor/wiki/Objektov%C3%BD-n%C3%A1vrh-aplikace/_edit#1-%C3%9Avod)
+[1. Úvod]()
 
 
 ### Verze dokumentu 1.0
