@@ -1,1 +1,27 @@
-Test
+# Obsah
+
+[1. Úvod](https://github.com/neurofishteam/STDCR_monitor/wiki/Objektov%C3%BD-n%C3%A1vrh-aplikace/_edit#1-%C3%9Avod)
+
+
+### Verze dokumentu 1.0
+
+
+# 1. Úvod
+
+Tento dokument má popisovat návrh aplikace pro linuxový systém. Nejprve bude popsán kontext systému a celková architektura systému. Poté následuje návrh jednotlivých podsystémů. Návrh systému slouží jako kostra pro implementaci a jako dokumentace pro jeho pozdější údržbu.
+
+## 1.1 Účel systému
+
+Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umožňovat do grafického rozhraní zadávat parametry a ovládat stimulátor pro neuroinformatické experimenty vytvořený na KIV. Stimulátor je používán pro psychologický výzkum a klinickou diagnostiku. Je vybaven generátorem signálů pro synchronizaci s počítačem, na kterém jsou zaznamenávány vyšetřované mozkové aktivity.
+
+## 1.2 Slovníček definic, pojmů a zkratek
+
+•	Elektroencefalografie (EEG) - diagnostická metoda pro vyšetřování mozkové aktivity. Snímajícími elektrodami může být sledován elektrický potenciál mozku. 
+
+•	Evokované potenciály (ERP) - elektrofyziologické odpovědi centrálního nervového systému na různé druhy stimulů. 
+
+•	Brain-computer interface (BCI) - umožňuje lidem komunikovat a ovládat vnější svět bez cesty prostřednictvím mozku a periferních nervů a svalů.
+
+## 1.3 Odkazy na další dokumenty
+
+•	Dokument specifikace požadavků - [Specifikace](https://github.com/neurofishteam/STDCR_monitor/wiki/Specifikace-1.0)
