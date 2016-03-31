@@ -8,11 +8,11 @@
 
 # 1. Úvod
 
-Tento dokument má popisovat návrh aplikace pro linuxový systém. Nejprve bude popsán kontext systému a celková architektura systému. Poté následuje návrh jednotlivých podsystémů. Návrh systému slouží jako kostra pro implementaci a jako dokumentace pro jeho pozdější údržbu.
+Tento dokument má popisovat návrh aplikace pro nastavení parametrů stimulátoru na měření neuroinformatických experimentů. Nejprve bude popsán kontext systému a celková architektura systému. Poté následuje návrh jednotlivých podsystémů. Návrh systému slouží jako kostra pro implementaci a jako dokumentace pro jeho pozdější údržbu.
 
 ## 1.1 Účel systému
 
-Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umožňovat do grafického rozhraní zadávat parametry a ovládat stimulátor pro neuroinformatické experimenty vytvořený na KIV. Stimulátor je používán pro psychologický výzkum a klinickou diagnostiku. Je vybaven generátorem signálů pro synchronizaci s počítačem, na kterém jsou zaznamenávány vyšetřované mozkové aktivity.
+Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umožňovat do grafického rozhraní zadávat parametry a ovládat stimulátor pro neuroinformatické experimenty vytvořený na KIV. Stimulátor je používán pro kognitivní výzkum a klinickou diagnostiku. Je vybaven generátorem signálů pro synchronizaci s počítačem, na kterém jsou zaznamenávány vyšetřované mozkové aktivity.
 
 ## 1.2 Slovníček definic, pojmů a zkratek
 
