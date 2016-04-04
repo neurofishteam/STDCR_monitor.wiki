@@ -25,3 +25,11 @@ Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umo
 ## 1.3 Odkazy na další dokumenty
 
 •	Dokument specifikace požadavků - [Specifikace](https://github.com/neurofishteam/STDCR_monitor/wiki/Specifikace-1.0)
+
+# 2. Kontext a architektura systému
+
+## 2.1 Kontext systému
+
+![kontextový diagram](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/Kontextovy_diagram.png)
+
+## 2.2 Architektura systému, přehled podsystémů
