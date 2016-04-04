@@ -33,3 +33,11 @@ Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umo
 ![kontextový diagram](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/Kontextovy_diagram.png)
 
 ## 2.2 Architektura systému, přehled podsystémů
+
+![architektura systému](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/Architektura_systemu.png)
+
+## 2.3 Zvolená technologie, programovací jazyk 
+
+•	framework Qt 4 - přítomnost frameworku na Raspberry Pi 2 v stimulátoru  
+
+•	C++ - vychází z volby použití frameworku Qt 4
