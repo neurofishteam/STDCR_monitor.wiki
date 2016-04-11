@@ -98,7 +98,7 @@ Třída pro vytvoření okna aplikace a hlavního menu.
 
 ## 4.1.2 Stimulator
 
-Třída pro obsluhu sériové komunikace, se stimulátorem. Obsahuje definice pro realizaci komunikačního protokolu.
+Třída pro obsluhu sériové komunikace se stimulátorem. Obsahuje definice pro realizaci komunikačního protokolu.
 
 **Konstruktor**
 
@@ -120,3 +120,18 @@ Třída pro obsluhu sériové komunikace, se stimulátorem. Obsahuje definice pr
 
 •	void connected(bool) - signál, notifikuje připojené objekty o stavu připojení k zařízení
     
+## 4.1.3 Experiment
+
+Rozhraní pro společné vlastnosti experimentů. Poděděné vlastnosti se využívají pro jednotné ovládání experimentů z hlavního okna a naopak. Třída nelze instanciaovat.
+
+**Metody**
+
+•	virtual bool isImplemented() = 0 - povinný override, říká zda je experiment implementován, hodnota false vede k šedivému tlačítku v hlavním menu 
+
+•	virtual QString getName() = 0 - povinný override, vrací název experimentu
+
+•	virtual void setStimulator(Stimulator *port) - předá odkaz na třídu Stimulátor, při overridu je možné v experimentu například pověsit sloty na signály s příchozími informacemi    
+
+•	virtual void changeExperimentState(bool state) - start a zastavení experimentu
+
+•	void experimentStateChanged(bool) - signál, notifikuje o změně stavu, startu nebo zastavení experimentu
