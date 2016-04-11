@@ -193,3 +193,30 @@ Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů pro reprezentaci bi
 
 •	QString *toNiceString() - vrací pěkný řetězec jedniček a nul, odsazený každé 4 čísla
 
+•	QString *toString() - vrací řetězec jedniček a nul
+
+•	void fromString(QString s) - načte hodnotu z řetězce jedniček a nul
+
+•	void valueChanged() - signál, notifikuje o změně hodnoty
+
+## 4.1.12 QWaveForm
+
+Třída widgetu QWaveForm, vykreslí vlnu čtvercového signálu
+
+**Konstruktor**
+
+•	QWaveForm(int length, QWidget *parent = 0) - konstruktor třídy QWaveForm, nastavuje délku
+
+**Metody**
+
+•	void patternResize(int rows, int columns) - změní velikost mřížky, zvětšený prostor je naplněn nulami, zmenšený nenávratně ztracen 
+
+•	std::vector<bool> value() - vrací binární pole
+
+•	QString *toNiceString() - vrací pěkný řetězec jedniček a nul, odsazený každé 4 čísla
+
+•	QString *toString() - vrací řetězec jedniček a nul
+
+•	void fromString(QString s) - načte hodnotu z řetězce jedniček a nul
+
+•	void valueChanged() - signál, notifikuje o změně hodnoty
