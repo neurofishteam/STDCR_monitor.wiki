@@ -85,6 +85,7 @@ Třída pro vytvoření okna aplikace a hlavního menu.
 **Destruktor**
 
 •	~MainWindow() - destruktor třídy MainWindow
+
 **Metody**
 
 •	void initExperiments() - iniciuje instance experimentů, předá jim třídu stimulátor pro umožnění komunikace experimentů  
@@ -162,9 +163,33 @@ Třída experimentu BIOSENSOR_LOGGER, neimplementováno
 
 ## 4.1.10 QSaveLoadWidget
 
-Třída widgetu QSaveLoadWidget,
+Třída widgetu QSaveLoadWidget, jedná se o složěný widget pro výběr souboru ze seznamu popřípadě zadaní názvu, obsahuje tlačítka pro načtení a uložení souboru
 
+**Konstruktor**
 
+•	QSaveLoadWidget(const QString directory, const QString prefix, const QString suffix, QWidget *parent = 0) - konstruktor třídy QSaveLoadWidget, nastavavíme adresář, prefix a suffix(koncovka) jména souboru
 
+**Metody**
 
+•	void refreshList() - slot, obnoví seznam souborů, například po tom co experiment uloží soubor
+
+•	void save(QString) - signál, notifikuje o vybrání souboru pro uložení
+
+•	void load(QString) - signál, notifikuje o vybrání souboru pro načtení
+
+## 4.1.11 QCheckGrid
+
+Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů 
+
+**Konstruktor**
+
+•	QSaveLoadWidget(const QString directory, const QString prefix, const QString suffix, QWidget *parent = 0) - konstruktor třídy QSaveLoadWidget, nastavavíme adresář, prefix a suffix(koncovka) jména souboru
+
+**Metody**
+
+•	void refreshList() - slot, obnoví seznam souborů, například po tom co experiment uloží soubor
+
+•	void save(QString) - signál, notifikuje o vybrání souboru pro uložení
+
+•	void load(QString) - signál, notifikuje o vybrání souboru pro načtení
 
