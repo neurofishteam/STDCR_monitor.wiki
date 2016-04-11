@@ -36,8 +36,18 @@ Cílem projektu je navrhnout a implementovat aplikaci pro linux, která bude umo
 
 ![architektura systému](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/Architektura_systemu.png)
 
+Systém dodržuje klasickou tří vrstvou architekturu. 
+
 ## 2.3 Zvolená technologie, programovací jazyk 
 
 •	framework Qt 4 - přítomnost frameworku na Raspberry Pi 2 v stimulátoru  
 
 •	C++ - vychází z volby použití frameworku Qt 4
+
+# 3. Typy informací zpracovávané systémem
+
+## 3.1 Výstupní soubory
+
+## 3.2 Komunikace
+
+Komunikace pro ERP experiment bude realizována podle následujícího [protokolu](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf). Komunikace pro ostatní experimenty nebude implementována z důvodu nedostačujícího protokolu.  
