@@ -58,7 +58,7 @@ Vytvoření GUI a implementace přenosu parametrů.
 
 ## 4.1 Přehled tříd
 
-![Diagram tříd](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/uml.png)
+![Diagram tříd](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/uml_diagram.png)
 
 ## 4.1.1 MainWindow
 
