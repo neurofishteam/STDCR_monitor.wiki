@@ -82,19 +82,41 @@ Třída pro vytvoření okna aplikace a hlavního menu.
 
 •	MainWindow(QWidget *parent) - konstruktor třídy MainWindow
 
+**Destruktor**
+
+•	~MainWindow() - destruktor třídy MainWindow
 **Metody**
 
-•	void menuButtonClick() - ukládá vybraný experiment z hlavního menu 
-
-•	void backClick() - vrátí se z menu pro experiment do hlavního menu 
+•	void initExperiments() - iniciuje instance experimentů, předá jim třídu stimulátor pro umožnění komunikace experimentů  
 
 
+•	void menuButtonClick() - slot, přejde do zobrazení experimentu  
 
+•	void backClick() - vrátí se z experimentu do hlavního menu 
 
+•	void startStopClick() - předá experimentu příkaz k spuštění nebo zastavení experimentu 
 
+## 4.1.2 Stimulator
 
+Třída pro obsluhu sériové komunikace, se stimulátorem. Obsahuje definice pro realizaci komunikačního protokolu.
 
+**Konstruktor**
 
+•	Stimulator(const QString filename = 0) - konstruktor třídy Stimulator, při jeho zavolání je možno nastavit seriové zařízení
 
+**Metody**
 
+•	void setFile(const QString filename) - nastaví název zařízení
 
+•	void fileConnect() - připojí se k zařízení
+
+•	void portDisconnect() - odpojí se od zařízení
+
+•	bool isPortConnected() - vrací stav připojení zařízení
+
+•	void sendMessage(char messageType) - obalí zprávu do paketu a odešle na zařízení
+
+•	void incomingMessage(char, QByteArray) - signál, notifikuje připojené objekty a předá přijatý paket ze zařízení
+
+•	void connected(bool) - signál, notifikuje připojené objekty o stavu připojení k zařízení
+    
