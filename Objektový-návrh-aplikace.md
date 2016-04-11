@@ -135,3 +135,36 @@ Rozhraní pro společné vlastnosti experimentů. Poděděné vlastnosti se vyu�
 •	virtual void changeExperimentState(bool state) - start a zastavení experimentu
 
 •	void experimentStateChanged(bool) - signál, notifikuje o změně stavu, startu nebo zastavení experimentu
+
+## 4.1.4 ERP
+
+Třída experimentu Event-related potential 
+
+## 4.1.5 BCI
+
+Třída experimentu Brain–computer interface, obsahuje 3 experimenty C-VEP,F-VEP,T-VEP.
+
+## 4.1.6 RESPONSE_EXPERIMENT
+
+Třída experimentu RESPONSE_EXPERIMENT
+
+## 4.1.7 TEST_MODE
+
+Třída experimentu TEST_MODE, slouží k otestování napětí simulátoru a funkčnosti jednotlivých led
+
+## 4.1.8 AUTOSTIMULATION
+
+Třída experimentu AUTOSTIMULATION, neimplementováno
+
+## 4.1.9 BIOSENSOR_LOGGER
+
+Třída experimentu BIOSENSOR_LOGGER, neimplementováno
+
+## 4.1.10 QSaveLoadWidget
+
+Třída widgetu QSaveLoadWidget,
+
+
+
+
+
