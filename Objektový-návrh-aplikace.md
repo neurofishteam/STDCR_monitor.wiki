@@ -2,6 +2,12 @@
 
 [1. Úvod](https://github.com/neurofishteam/STDCR_monitor/wiki/Objektov%C3%BD-n%C3%A1vrh-aplikace#1-%C3%9Avod)
 
+[2. Kontext a architektura systému](https://github.com/neurofishteam/STDCR_monitor/wiki/Objektov%C3%BD-n%C3%A1vrh-aplikace#2-kontext-a-architektura-syst%C3%A9mu)
+
+[3. Typy informací zpracovávané systémem](https://github.com/neurofishteam/STDCR_monitor/wiki/Objektov%C3%BD-n%C3%A1vrh-aplikace#3-typy-informac%C3%AD-zpracov%C3%A1van%C3%A9-syst%C3%A9mem)
+
+[4. Návrh systému](https://github.com/neurofishteam/STDCR_monitor/wiki/Objektov%C3%BD-n%C3%A1vrh-aplikace#4-n%C3%A1vrh-syst%C3%A9mu)
+
 
 ### Verze dokumentu 1.0
 
@@ -46,7 +52,15 @@ Systém dodržuje klasickou tří vrstvou architekturu.
 
 # 3. Typy informací zpracovávané systémem
 
-## 3.1 Výstupní soubory
+## 3.1 Vstupní a výstupní soubory
+
+Vstupní a výstupní soubory jsou schémata nastavení jednotlivých testů. Formát těchto souborů je podle následujících xml souborů: 
+
+•	[ERP schéma](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/erp_test.xml)
+
+•	[BCI schéma](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/bci_test.xml)
+
+•	[Response experiment schéma](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/re_test.xml)
 
 ## 3.2 Komunikace
 
