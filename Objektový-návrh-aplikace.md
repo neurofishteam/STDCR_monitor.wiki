@@ -66,6 +66,8 @@ Vstupní a výstupní soubory jsou schémata nastavení jednotlivých testů. Fo
 
 Komunikace pro ERP experiment bude realizována podle následujícího [protokolu](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf). Komunikace pro ostatní experimenty nebude implementována, pokud nebude dodán upravený protokol. 
 
+Dále je pro komunikaci se stimulátorem přes sériový port využívána knihovna [qextserialport](http://qextserialport.github.io)
+
 # 4. Návrh systému 
 
 Vytvoření GUI a implementace přenosu parametrů. 
