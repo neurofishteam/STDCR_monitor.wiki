@@ -209,14 +209,4 @@ Třída widgetu QWaveForm, vykreslí vlnu čtvercového signálu
 
 **Metody**
 
-•	void patternResize(int rows, int columns) - změní velikost mřížky, zvětšený prostor je naplněn nulami, zmenšený nenávratně ztracen 
-
-•	std::vector<bool> value() - vrací binární pole
-
-•	QString *toNiceString() - vrací pěkný řetězec jedniček a nul, odsazený každé 4 čísla
-
-•	QString *toString() - vrací řetězec jedniček a nul
-
-•	void fromString(QString s) - načte hodnotu z řetězce jedniček a nul
-
-•	void valueChanged() - signál, notifikuje o změně hodnoty
+•	QSize sizeHint() , QSize minimumSizeHint() - vrací velikost widget, obě stejně protože widget není roztažitelný
