@@ -50,4 +50,17 @@ Systém dodržuje klasickou tří vrstvou architekturu.
 
 ## 3.2 Komunikace
 
-Komunikace pro ERP experiment bude realizována podle následujícího [protokolu](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf). Komunikace pro ostatní experimenty nebude implementována z důvodu nedostačujícího protokolu.  
+Komunikace pro ERP experiment bude realizována podle následujícího [protokolu](https://github.com/neurofishteam/STDCR_monitor/blob/master/novy_protokol.pdf). Komunikace pro ostatní experimenty nebude implementována, pokud nebude dodán upravený protokol. 
+
+# 4. Návrh systému 
+
+Vytvoření GUI a implementace přenosu parametrů. 
+
+## 4.1 Přehled tříd
+
+![Diagram tříd](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/uml.png)
+
+## 4.1.1 
+
+
+
