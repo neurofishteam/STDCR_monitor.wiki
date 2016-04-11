@@ -179,17 +179,17 @@ Třída widgetu QSaveLoadWidget, jedná se o složěný widget pro výběr soubo
 
 ## 4.1.11 QCheckGrid
 
-Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů 
+Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů pro reprezentaci binárního pole, nebo čtvercové waveformy
 
 **Konstruktor**
 
-•	QSaveLoadWidget(const QString directory, const QString prefix, const QString suffix, QWidget *parent = 0) - konstruktor třídy QSaveLoadWidget, nastavavíme adresář, prefix a suffix(koncovka) jména souboru
+•	QCheckGrid(int rows, int columns, QWidget *parent = 0) - konstruktor třídy QCheckGrid, nastavuje sloupce a řádky
 
 **Metody**
 
-•	void refreshList() - slot, obnoví seznam souborů, například po tom co experiment uloží soubor
+•	void patternResize(int rows, int columns) - změní velikost mřížky, zvětšený prostor je naplněn nulami, zmenšený nenávratně ztracen 
 
-•	void save(QString) - signál, notifikuje o vybrání souboru pro uložení
+•	std::vector<bool> value() - vrací binární pole
 
-•	void load(QString) - signál, notifikuje o vybrání souboru pro načtení
+•	QString *toNiceString() - vrací pěkný řetězec jedniček a nul, odsazený každé 4 čísla
 
