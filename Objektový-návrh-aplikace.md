@@ -60,7 +60,27 @@ Vytvoření GUI a implementace přenosu parametrů.
 
 ![Diagram tříd](https://github.com/neurofishteam/STDCR_monitor/blob/specifikace/uml.png)
 
-## 4.1.1 
+## 4.1.1 MainWindow
+
+Třída pro vytvoření okna aplikace a hlavního menu. 
+
+**Konstruktor**
+
+•	MainWindow(QWidget *parent) - konstruktor třídy MainWindow
+
+**Metody**
+
+•	void menuButtonClick() - ukládá vybraný experiment z hlavního menu 
+
+•	void backClick() - vrátí se z menu pro experiment do hlavního menu 
+
+
+
+
+
+
+
+
 
 
 
