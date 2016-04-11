@@ -139,7 +139,7 @@ Rozhraní pro společné vlastnosti experimentů. Poděděné vlastnosti se vyu�
 
 ## 4.1.4 ERP
 
-Třída experimentu Event-related potential 
+Třída experimentu Event-related potential.
 
 ## 4.1.5 BCI
 
@@ -147,23 +147,23 @@ Třída experimentu Brain–computer interface, obsahuje 3 experimenty C-VEP,F-V
 
 ## 4.1.6 RESPONSE_EXPERIMENT
 
-Třída experimentu RESPONSE_EXPERIMENT
+Třída experimentu RESPONSE_EXPERIMENT.
 
 ## 4.1.7 TEST_MODE
 
-Třída experimentu TEST_MODE, slouží k otestování napětí simulátoru a funkčnosti jednotlivých led
+Třída experimentu TEST_MODE, slouží k otestování napětí simulátoru a funkčnosti jednotlivých led.
 
 ## 4.1.8 AUTOSTIMULATION
 
-Třída experimentu AUTOSTIMULATION, neimplementováno
+Třída experimentu AUTOSTIMULATION, neimplementováno.
 
 ## 4.1.9 BIOSENSOR_LOGGER
 
-Třída experimentu BIOSENSOR_LOGGER, neimplementováno
+Třída experimentu BIOSENSOR_LOGGER, neimplementováno.
 
 ## 4.1.10 QSaveLoadWidget
 
-Třída widgetu QSaveLoadWidget, jedná se o složěný widget pro výběr souboru ze seznamu popřípadě zadaní názvu, obsahuje tlačítka pro načtení a uložení souboru
+Třída widgetu QSaveLoadWidget, jedná se o složěný widget pro výběr souboru ze seznamu popřípadě zadaní názvu, obsahuje tlačítka pro načtení a uložení souboru.
 
 **Konstruktor**
 
@@ -171,7 +171,7 @@ Třída widgetu QSaveLoadWidget, jedná se o složěný widget pro výběr soubo
 
 **Metody**
 
-•	void refreshList() - slot, obnoví seznam souborů, například po tom co experiment uloží soubor
+•	void refreshList() - slot, obnoví seznam souborů, například potom co experiment uloží soubor
 
 •	void save(QString) - signál, notifikuje o vybrání souboru pro uložení
 
@@ -179,7 +179,7 @@ Třída widgetu QSaveLoadWidget, jedná se o složěný widget pro výběr soubo
 
 ## 4.1.11 QCheckGrid
 
-Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů pro reprezentaci binárního pole, nebo čtvercové waveformy
+Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů pro reprezentaci binárního pole, nebo čtvercové waveformy.
 
 **Konstruktor**
 
@@ -201,7 +201,7 @@ Třída widgetu QCheckGrid, vytváří mřížku QCheckBoxů pro reprezentaci bi
 
 ## 4.1.12 QWaveForm
 
-Třída widgetu QWaveForm, vykreslí vlnu čtvercového signálu
+Třída widgetu QWaveForm, vykreslí vlnu čtvercového signálu.
 
 **Konstruktor**
 
