@@ -86,3 +86,15 @@
 | VOLTAGE 3.3V  | -  | -  | 24.4.2016  | Tušl  |
 | VOLTAGE 5.0V  | -  | -  | 24.4.2016  | Tušl  |
 | VOLTAGE LED  | -  | -  | 24.4.2016  | Tušl  |
+
+
+# SCHEMA
+
+
+| **Název test**  | **Uložení schématu** | **Načtení schématu**  | Datum testu  | Testoval  |
+|---|:-:|:-:|:-:|:-:|
+| ERP  | OK  | OK  | 24.4.2016  | Tušl  |
+| BCI f-VEP | OK  | OK | 24.4.2016   | Tušl  |
+| BCI t-VEP | OK  | OK  | 24.4.2016  | Tušl  |
+| BCI c-VEP  | OK  | OK | 24.4.2016  | Tušl  |
+| RESPONSE EXPERIMENT  | OK  | OK  | 24.4.2016  | Tušl  |
