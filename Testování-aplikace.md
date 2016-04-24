@@ -2,70 +2,68 @@
 
 | **Název parametru**  | **Správný rozsah hodnot**  | **Uložení do schématu**  | **Načtení ze schématu**  | **Přenos do stimulátoru**  | Datum testu  | Testoval  |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| OUT  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| WAIT  | OK  |   |   | -  | 24.4.2016   | Tušl  |
-| EDGE  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| RAND  | OK  |   |   |  - | 24.4.2016  | Tušl  |
-| PULSE UP  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| PULSE DOWN  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| DISTRIBUTION VALUE  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| DISTRIBUTION DELAY  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| BRIGHTNESS  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Přidávání LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Clear LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
+| OUT  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| WAIT  | OK  | OK  | OK  | -  | 24.4.2016   | Tušl  |
+| EDGE  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| RAND  | OK  | OK  | OK  |  - | 24.4.2016  | Tušl  |
+| PULSE UP  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| PULSE DOWN  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| DISTRIBUTION VALUE  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| DISTRIBUTION DELAY  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| BRIGHTNESS  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| Přidávání LED  | OK  | -  | -  | -  | 24.4.2016  | Tušl  |
+| Clear LED  | OK  | -  | -  | -  | 24.4.2016  | Tušl  |
 
 # BCI test
 
 ## f-VEP
 | **Název parametru**  | **Správný rozsah hodnot**  | **Uložení do schématu**  | **Načtení ze schématu**  | **Přenos do stimulátoru**  | Datum testu  | Testoval  |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| TIME ON  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| TIME OFF  | OK  |   |   | -  | 24.4.2016   | Tušl  |
-| FREQUENCY  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| DUTY CYCLE  | OK  |   |   |  - | 24.4.2016  | Tušl  |
-| BRIGHTNESS  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Přidávání LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Clear LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
+| TIME ON  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| TIME OFF  | OK  | OK  | OK  | -  | 24.4.2016   | Tušl  |
+| FREQUENCY  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| DUTY CYCLE  | OK  | OK  | OK  |  - | 24.4.2016  | Tušl  |
+| BRIGHTNESS  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| Přidávání LED  | OK  | - | -  | -  | 24.4.2016  | Tušl  |
+| Clear LED  | OK  | - | -  | -  | 24.4.2016  | Tušl  |
 
 ## t-VEP
 | **Název parametru**  | **Správný rozsah hodnot**  | **Uložení do schématu**  | **Načtení ze schématu**  | **Přenos do stimulátoru**  | Datum testu  | Testoval  |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| PATTERN  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| PATTERN LENGTH | OK  |   |   | -  | 24.4.2016   | Tušl  |
-| PULSE LENGTH  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| PULSE SKEW  | OK  |   |   |  - | 24.4.2016  | Tušl  |
-| BRIGHTNESS  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Přidávání LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Clear LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
+| PATTERN  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| PATTERN LENGTH | OK  | OK  | OK  | -  | 24.4.2016   | Tušl  |
+| PULSE LENGTH  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| PULSE SKEW  | OK  | OK  | OK  |  - | 24.4.2016  | Tušl  |
+| BRIGHTNESS  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| Přidávání LED  | OK  | -  | -  | -  | 24.4.2016  | Tušl  |
+| Clear LED  | OK  | -  | -  | -  | 24.4.2016  | Tušl  |
 
 ## c-VEP
 | **Název parametru**  | **Správný rozsah hodnot**  | **Uložení do schématu**  | **Načtení ze schématu**  | **Přenos do stimulátoru**  | Datum testu  | Testoval  |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| STIMULI COUNT | je povolen rozsah 0-8  |   |   | -  | 24.4.2016   | Tušl  |
-| PATTERN  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| PULSE LENGTH  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| PULSE SKEW  | OK  |   |   |  - | 24.4.2016  | Tušl  |
-| BRIGHTNESS  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Přidávání LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| Clear LED  | OK  |   |   | -  | 24.4.2016  | Tušl  |
+| STIMULI COUNT | je povolen rozsah 0-8  | OK  | OK  | -  | 24.4.2016   | Tušl  |
+| PATTERN  | OK  | OK  | OK | -  | 24.4.2016  | Tušl  |
+| PULSE LENGTH  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| PULSE SKEW  | OK  | OK  | OK  |  - | 24.4.2016  | Tušl  |
+| BRIGHTNESS  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
 
 # RESPONSE EXPERIMENT
 
 | **Název parametru**  | **Správný rozsah hodnot**  | **Uložení do schématu**  | **Načtení ze schématu**  | **Přenos do stimulátoru**  | Datum testu  | Testoval  |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| LED COUNT  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| CYCLES  | OK  |   |   | -  | 24.4.2016   | Tušl  |
-| WAIT TIME - FIXED | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| WAIT TIME - RANDOM  | OK  |   |   |  - | 24.4.2016  | Tušl  |
-| MISS TIME  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| ON FAIL  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| BRIGHTNESS  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| DISTRIBUTION DELAY  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| BRIGHTNESS  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| SEX  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| AGE  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| WEIGHT  | OK  |   |   | -  | 24.4.2016  | Tušl  |
-| HEIGHT  | OK  |   |   | -  | 24.4.2016  | Tušl  |
+| LED COUNT  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| CYCLES  | OK  | OK  | OK  | -  | 24.4.2016   | Tušl  |
+| WAIT TIME - FIXED | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| WAIT TIME - RANDOM  | OK  | OK  | OK  |  - | 24.4.2016  | Tušl  |
+| MISS TIME  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| ON FAIL  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| BRIGHTNESS  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| DISTRIBUTION DELAY  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| BRIGHTNESS  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| SEX  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| AGE  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| WEIGHT  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
+| HEIGHT  | OK  | OK  | OK  | -  | 24.4.2016  | Tušl  |
 
 ##RESPONSE EXPERIMENT TEST MODE
 
